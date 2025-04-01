@@ -63,7 +63,7 @@ If this project has helped you:
 
 ## 📜 License & Attribution
 This project is open-source and licensed under the **MIT License**.  
-🔗 [Read the full license](LICENSE.md)
+🔗 [Read the full license](https://github.com/iamAntimPal/MSWord-Learning-Hub/blob/main/LICENSE)
 
 ---
 
