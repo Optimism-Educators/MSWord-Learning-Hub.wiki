@@ -10,7 +10,7 @@
 - [Intermediate Lessons](Intermediate.md)
 - [Advanced Lessons](Advanced.md)
 - [FAQs](FAQs.md)
-- [Contributing](Contributing.md)
+- [Contributing](https://github.com/iamAntimPal/MSWord-Learning-Hub/blob/main/CONTRIBUTING.md)
 
 ---
 
@@ -29,6 +29,6 @@ Use the sidebar to navigate through the lessons and start your journey to master
 ## How to Use This Wiki
 - **Follow the lessons:** Each page contains detailed tutorials and practical exercises.
 - **Search for keywords:** Use terms like **"Learn MS Word," "MS Word Guide," "Word Tutorials,"** and **"MS Word tips & tricks"** to quickly find the topic you need.
-- **Contribute:** If you have ideas or improvements, head over to the [Contributing](Contributing.md) page to get started.
+- **Contribute:** If you have ideas or improvements, head over to the [Contributing](https://github.com/iamAntimPal/MSWord-Learning-Hub/blob/main/CONTRIBUTING.md) page to get started.
 
 Happy Learning! 🚀
