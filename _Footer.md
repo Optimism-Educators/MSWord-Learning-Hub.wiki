@@ -23,13 +23,13 @@ This repository is **SEO-optimized** with targeted keywords such as:
 🔹 [FAQ](FAQ.md) – Frequently Asked Questions  
 🔹 [Troubleshooting](Troubleshooting.md) – Fix common issues  
 🔹 [Resources](Resources.md) – External links, cheatsheets  
-🔹 [How to Contribute](Contributing.md) – Join the project  
+🔹 [How to Contribute](https://github.com/iamAntimPal/MSWord-Learning-Hub/blob/main/CONTRIBUTING.md) – Join the project  
 
 ---
 
 ## 🌍 Connect With Us
 💡 Have questions or suggestions? Want to collaborate? Find us here:
-- 🔗 **GitHub Discussions:** [Join the community](https://github.com/your-repo/discussions)
+- 🔗 **GitHub Discussions:** [Join the community](https://github.com/iamAntimPal/MSWord-Learning-Hub/discussions)
 - 📢 **Twitter:** [Follow us for updates](https://twitter.com/your-profile)
 - 📰 **Blog:** [Read more Word tips](https://your-blog.com)
 - 📺 **YouTube:** [Watch video tutorials](https://youtube.com/your-channel)
