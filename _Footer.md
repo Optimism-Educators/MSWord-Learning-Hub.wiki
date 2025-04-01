@@ -1,5 +1,3 @@
-# 📚 MSWord-Learning-Hub – Footer
-
 ## 🚀 About This Repository
 Welcome to **MSWord-Learning-Hub**, the ultimate open-source guide to **learning MS Word** from beginner to advanced levels. This project is dedicated to helping individuals **master Microsoft Word formatting, document automation, and advanced features** through structured tutorials, exercises, and practical examples.
 
@@ -56,10 +54,10 @@ If this project has helped you:
 📢 **Share it with your friends & colleagues!**  
 
 ### 📌 Badges
-![GitHub stars](https://img.shields.io/github/stars/your-username/MSWord-Learning-Hub?style=social)
-![GitHub forks](https://img.shields.io/github/forks/your-username/MSWord-Learning-Hub?style=social)
-![GitHub contributors](https://img.shields.io/github/contributors/your-username/MSWord-Learning-Hub)
-![GitHub last commit](https://img.shields.io/github/last-commit/your-username/MSWord-Learning-Hub)
+![GitHub stars](https://img.shields.io/github/stars/iamAntimPal/MSWord-Learning-Hub?style=social)
+![GitHub forks](https://img.shields.io/github/forks/iamAntimPal/MSWord-Learning-Hub?style=social)
+![GitHub contributors](https://img.shields.io/github/contributors/iamAntimPal/MSWord-Learning-Hub)
+![GitHub last commit](https://img.shields.io/github/last-commit/iamAntimPal/MSWord-Learning-Hub)
 
 ---
 
